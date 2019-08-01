@@ -1,6 +1,6 @@
 # More Snippets
 
-More example on how to include other projects with CPM.
+More examples on how to include other projects with CPM.
 
 ## [rang](https://github.com/agauniyal/rang)
 
