@@ -6,3 +6,4 @@ CPM differs from conventional package managers as it supports adding any type of
 4. Understand semantic versioning [here](https://semver.org/spec/v2.0.0.html) and [here](https://en.wikipedia.org/wiki/Software_versioning).
 5. Use the version in your project e.g. `project("myproj" VERSION 0.1.0.0 LANGUAGES CXX)`.
 6. Tag your releases with the version.
+7. Provide options to enable or disable tests and examples.
