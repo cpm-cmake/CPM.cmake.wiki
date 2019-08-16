@@ -2,7 +2,9 @@
 
 More examples on how to include other projects with CPM.
 
-## [rang](https://github.com/agauniyal/rang)
+## CLI
+
+### [rang](https://github.com/agauniyal/rang)
 
 ```cmake
 CPMAddPackage(
@@ -13,5 +15,200 @@ CPMAddPackage(
 if(rang_ADDED)
   add_library(rang INTERFACE IMPORTED)
   target_include_directories(rang INTERFACE "${rang_SOURCE_DIR}/include")
+endif()
+```
+
+### [Linenoise](https://github.com/antirez/linenoise)
+
+```cmake
+CPMAddPackage(
+  NAME linenoise
+  GIT_TAG 1.0
+  GITHUB_REPOSITORY antirez/linenoise
+)
+
+if(linenoise_ADDED)
+  add_library(linenoise ${linenoise_SOURCE_DIR}/linenoise.c)
+  target_include_directories(linenoise PUBLIC ${linenoise_SOURCE_DIR})
+endif()
+```
+
+### [cxxopts](https://github.com/jarro2783/cxxopts)
+
+```cmake
+CPMAddPackage(
+  NAME cxxopts
+  GITHUB_REPOSITORY jarro2783/cxxopts
+  VERSION 2.2.0
+  OPTIONS
+    "CXXOPTS_BUILD_EXAMPLES Off"
+    "CXXOPTS_BUILD_TESTS Off"
+)
+```
+
+## Testing
+
+### [Doctest](https://github.com/onqtam/doctest)
+
+```cmake
+CPMAddPackage(
+  NAME doctest
+  GITHUB_REPOSITORY onqtam/doctest
+  GIT_TAG 2.3.2
+)
+```
+
+### [Catch2](https://github.com/catchorg/Catch2)
+
+```cmake
+CPMAddPackage(
+  NAME Catch2
+  GITHUB_REPOSITORY catchorg/Catch2
+  VERSION 2.5.0
+)
+```
+
+## Language extensions
+
+### [Boost (via boost-cmake)](https://github.com/Orphis/boost-cmake)
+
+```CMake
+CPMAddPackage(
+  NAME boost-cmake
+  GITHUB_REPOSITORY Orphis/boost-cmake
+  VERSION 1.67.0
+)
+```
+
+### [Range-v3](https://github.com/ericniebler/range-v3)
+
+```Cmake
+CPMAddPackage(
+  NAME range-v3
+  URL https://github.com/ericniebler/range-v3/archive/0.5.0.zip
+  VERSION 0.5.0
+  # the range-v3 CMakeLists screws with configuration options
+  DOWNLOAD_ONLY True
+)
+
+if(range-v3_ADDED) 
+  add_library(range-v3 INTERFACE IMPORTED)
+  target_include_directories(range-v3 INTERFACE "${range-v3_SOURCE_DIR}/include")
+endif()
+```
+
+
+## Serialization
+
+### [Yaml-cpp](https://github.com/jbeder/yaml-cpp)
+
+```CMake
+CPMAddPackage(
+  NAME yaml-cpp
+  GITHUB_REPOSITORY jbeder/yaml-cpp
+  # 0.6.2 uses depricated CMake syntax
+  VERSION 0.6.3
+  # 0.6.3 is not released yet, so use a recent commit
+  GIT_TAG 012269756149ae99745b6dafefd415843d7420bb 
+  OPTIONS
+    "YAML_CPP_BUILD_TESTS Off"
+    "YAML_CPP_BUILD_CONTRIB Off"
+    "YAML_CPP_BUILD_TOOLS Off"
+)
+```
+
+### [nlohmann/json](https://github.com/nlohmann/json)
+
+```cmake
+CPMAddPackage(
+  NAME nlohmann_json
+  VERSION 3.6.1  
+  # the git repo is incredibly large, so we download the archived include directory
+  URL https://github.com/nlohmann/json/releases/download/v3.6.1/include.zip
+  URL_HASH SHA256=69cc88207ce91347ea530b227ff0776db82dcb8de6704e1a3d74f4841bc651cf
+)
+
+if (nlohmann_json_ADDED)
+  add_library(nlohmann_json INTERFACE IMPORTED)
+  target_include_directories(nlohmann_json INTERFACE ${nlohmann_json_SOURCE_DIR})
+endif()
+```
+
+## Benchmarking
+
+### [google/benchmark](https://github.com/google/benchmark)
+
+```cmake
+CPMAddPackage(
+  NAME benchmark
+  GITHUB_REPOSITORY google/benchmark
+  VERSION 1.4.1
+  OPTIONS
+    "BENCHMARK_ENABLE_TESTING Off"
+)
+
+if (benchmark_ADDED)
+  # compile with C++17
+  set_target_properties(benchmark PROPERTIES CXX_STANDARD 17)
+endif()
+```
+
+## Scripting languages
+
+### [Lua](https://www.lua.org)
+
+```cmake
+CPMAddPackage(
+  NAME lua
+  GIT_REPOSITORY https://github.com/lua/lua.git
+  VERSION 5.3.5
+  DOWNLOAD_ONLY YES
+)
+
+if (lua_ADDED)
+  # lua has no CMake support, so we create our own target
+
+  FILE(GLOB lua_sources ${lua_SOURCE_DIR}/*.c)
+  add_library(lua STATIC ${lua_sources})
+
+  target_include_directories(lua
+    PUBLIC
+      $<BUILD_INTERFACE:${lua_SOURCE_DIR}>
+  )
+endif()
+```
+
+### [Sol2](https://github.com/ThePhD/sol2)
+
+```cmake
+CPMAddPackage(
+  NAME sol2
+  URL https://github.com/ThePhD/sol2/archive/v3.0.2.zip
+  VERSION 3.0.2
+  DOWNLOAD_ONLY YES
+)
+
+if (sol2_ADDED)
+  add_library(sol2 INTERFACE IMPORTED)
+  target_include_directories(sol2 INTERFACE ${sol2_SOURCE_DIR}/include)
+  target_link_libraries(sol2 INTERFACE lua)
+endif()
+```
+
+## I/O
+
+### [FileWatcher](https://github.com/apetrone/simplefilewatcher)
+
+```cmake
+CPMAddPackage(
+  NAME FileWatcher
+  GIT_TAG ee0b97efd206282ef8bb4b9c10c90c941de4a52b
+  GIT_REPOSITORY https://github.com/apetrone/simplefilewatcher.git
+)
+
+if (FileWatcher_ADDED)
+  file (GLOB FileWatcherSources ${FileWatcher_SOURCE_DIR}/source/*.cpp)
+  add_library(FileWatcher ${FileWatcherSources})
+  target_include_directories(FileWatcher PUBLIC ${FileWatcher_SOURCE_DIR}/include)
 endif()
 ```
