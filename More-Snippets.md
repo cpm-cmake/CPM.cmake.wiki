@@ -1,6 +1,4 @@
-# More Snippets
-
-More examples on how to include other projects with CPM.
+Examples on how to include popular libraries using the [CPM CMake script](https://github.com/TheLartians/CPM). Feel free to extend the list with your own.
 
 ## CLI
 
