@@ -210,3 +210,22 @@ if (FileWatcher_ADDED)
   target_include_directories(FileWatcher PUBLIC ${FileWatcher_SOURCE_DIR}/include)
 endif()
 ```
+
+## Entity Component Systems
+
+### [EnTT](https://github.com/skypjack/entt)
+
+```CMake
+CPMAddPackage(
+  NAME EnTT
+  VERSION 3.1.1
+  GITHUB_REPOSITORY skypjack/entt
+  # EnTT's CMakeLists screws with configuration options
+  DOWNLOAD_ONLY True
+)
+
+if (EnTT_ADDED)
+  add_library(EnTT INTERFACE)
+  target_include_directories(EnTT INTERFACE ${EnTT_SOURCE_DIR}/src)
+endif()
+```
