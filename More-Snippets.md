@@ -229,3 +229,43 @@ if (EnTT_ADDED)
   target_include_directories(EnTT INTERFACE ${EnTT_SOURCE_DIR}/src)
 endif()
 ```
+
+## Reflection
+
+### [meta](https://github.com/skypjack/meta)
+
+```CMake
+CPMAddPackage(
+  NAME meta
+  VERSION 1.4.7
+  GITHUB_REPOSITORY skypjack/meta
+  # the project's CMakeLists messes with configuration options
+  DOWNLOAD_ONLY True
+)
+
+if (meta_ADDED)
+  add_library(meta INTERFACE)
+  target_include_directories(meta INTERFACE ${meta_SOURCE_DIR}/src)
+endif()
+```
+
+### [rttr](https://github.com/rttrorg/rttr)
+
+```CMake
+CPMAddPackage(
+  NAME rttr # link against RTTR::Core_Lib
+  VERSION 0.9.6
+  GITHUB_REPOSITORY rttrorg/rttr
+  OPTIONS
+    "BUILD_RTTR_DYNAMIC Off"
+    "BUILD_UNIT_TESTS Off"
+    "BUILD_STATIC On"
+    "BUILD_PACKAGE Off"
+    "BUILD_WITH_RTTI On"
+    "BUILD_EXAMPLES Off"
+    "BUILD_DOCUMENTATION Off"
+    "BUILD_INSTALLER Off"
+    "USE_PCH Off"
+    "CUSTOM_DOXYGEN_STYLE Off"
+)
+``` 
