@@ -95,6 +95,15 @@ if(range-v3_ADDED)
 endif()
 ```
 
+### [variant lite](https://github.com/martinmoene/variant-lite)
+
+```
+CPMAddPackage(
+  NAME variant-lite
+  GITHUB_REPOSITORY martinmoene/variant-lite
+  VERSION 1.2.2
+)
+```
 
 ## Serialization
 
