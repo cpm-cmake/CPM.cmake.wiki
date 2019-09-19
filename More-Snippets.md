@@ -97,7 +97,7 @@ endif()
 
 ### [variant lite](https://github.com/martinmoene/variant-lite)
 
-```
+```cmake
 CPMAddPackage(
   NAME variant-lite
   GITHUB_REPOSITORY martinmoene/variant-lite
