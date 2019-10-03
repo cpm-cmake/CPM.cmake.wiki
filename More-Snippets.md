@@ -278,3 +278,15 @@ CPMAddPackage(
     "CUSTOM_DOXYGEN_STYLE Off"
 )
 ``` 
+
+## Code Style
+
+### [Format.cmake](https://github.com/TheLartians/Format.cmake)
+
+```cmake
+CPMAddPackage(
+  NAME Format.cmake
+  GITHUB_REPOSITORY TheLartians/Format.cmake
+  VERSION 1.0
+)
+```
