@@ -66,6 +66,20 @@ CPMAddPackage(
 )
 ```
 
+### [google/googletest](https://github.com/google/googletest)
+
+```cmake
+CPMAddPackage(
+  NAME googletest
+  GITHUB_REPOSITORY google/googletest
+  GIT_TAG release-1.8.1
+  VERSION 1.8.1
+  OPTIONS
+      "INSTALL_GTEST OFF"
+      "gtest_force_shared_crt ON"
+)
+```
+
 ## Language extensions
 
 ### [Boost (via boost-cmake)](https://github.com/Orphis/boost-cmake)
@@ -139,6 +153,18 @@ if (nlohmann_json_ADDED)
   add_library(nlohmann_json INTERFACE IMPORTED)
   target_include_directories(nlohmann_json INTERFACE ${nlohmann_json_SOURCE_DIR})
 endif()
+```
+### [USCiLab/cereal](https://github.com/USCiLab/cereal)
+
+```cmake
+CPMAddPackage(
+  NAME cereal
+  VERSION 1.2.2
+  GITHUB_REPOSITORY USCiLab/cereal
+  OPTIONS
+    "SKIP_PORTABILITY_TEST ON"
+    "JUST_INSTALL_CEREAL ON"
+)
 ```
 
 ## Benchmarking
