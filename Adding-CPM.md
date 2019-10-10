@@ -2,7 +2,7 @@ As outlined in the README, there is more than one way to include `CPM.cmake` in 
 
 ````cmake
 set(CPM_DOWNLOAD_LOCATION "${CMAKE_BINARY_DIR}/cmake/CPM.cmake")
-set(CPM_VERSION 0.12)
+set(CPM_VERSION 0.14)
 
 if(NOT EXISTS ${CPM_DOWNLOAD_LOCATION})
   message(STATUS "Downloading CPM.cmake")
