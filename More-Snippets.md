@@ -316,3 +316,15 @@ CPMAddPackage(
   VERSION 1.0
 )
 ```
+
+## Compiler wrappers
+
+### [Ccache.camke](https://github.com/TheLartians/Ccache.cmake)
+
+```cmake
+CPMAddPackage(
+  NAME Ccache.cmake
+  GITHUB_REPOSITORY TheLartians/Ccache.cmake
+  VERSION 1.2
+)
+```
