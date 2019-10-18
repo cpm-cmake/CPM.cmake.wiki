@@ -6,7 +6,7 @@ set(CPM_VERSION 0.14)
 
 if(NOT EXISTS ${CPM_DOWNLOAD_LOCATION})
   message(STATUS "Downloading CPM.cmake")
-  file(DOWNLOAD https://raw.githubusercontent.com/TheLartians/CPM/v${CPM_VERSION}/cmake/CPM.cmake ${CPM_DOWNLOAD_LOCATION})
+  file(DOWNLOAD https://raw.githubusercontent.com/TheLartians/CPM.cmake/v${CPM_VERSION}/cmake/CPM.cmake ${CPM_DOWNLOAD_LOCATION})
 endif(NOT EXISTS ${CPM_DOWNLOAD_LOCATION})
 
 include(${CPM_DOWNLOAD_LOCATION})
