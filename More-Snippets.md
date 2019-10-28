@@ -305,7 +305,7 @@ CPMAddPackage(
 )
 ``` 
 
-## Code Style
+## CMake scripts
 
 ### [Format.cmake](https://github.com/TheLartians/Format.cmake)
 
@@ -317,7 +317,15 @@ CPMAddPackage(
 )
 ```
 
-## Compiler wrappers
+### [GroupSourcesByFolder.cmake](https://github.com/TheLartians/GroupSourcesByFolder.cmake)
+
+```cmake
+CPMAddPackage(
+  NAME GroupSourcesByFolder.cmake
+  GITHUB_REPOSITORY TheLartians/GroupSourcesByFolder.cmake
+  VERSION 1.0
+)
+```
 
 ### [Ccache.camke](https://github.com/TheLartians/Ccache.cmake)
 
