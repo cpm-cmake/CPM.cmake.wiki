@@ -246,6 +246,16 @@ if (FileWatcher_ADDED)
 endif()
 ```
 
+### [fmt](https://github.com/fmtlib/fmt)
+
+```cmake
+CPMAddPackage(
+  NAME fmt
+  GIT_TAG 6.1.2
+  GITHUB_REPOSITORY fmtlib/fmt
+)
+```
+
 ## Entity Component Systems
 
 ### [EnTT](https://github.com/skypjack/entt)
