@@ -351,10 +351,11 @@ CPMAddPackage(
 ## Utilities
 
 ### [tabulate](https://github.com/p-ranav/tabulate)
+
 ```CMake
 CPMAddPackage(
   NAME tabulate
   GITHUB_REPOSITORY p-ranav/tabulate
-  GIT_TAG origin/master
+  VERSION 1.0
 )
 ```
