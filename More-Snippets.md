@@ -92,6 +92,15 @@ CPMAddPackage(
 )
 ```
 
+### [tabulate](https://github.com/p-ranav/tabulate)
+```CMake
+CPMAddPackage(
+  NAME tabulate
+  GITHUB_REPOSITORY p-ranav/tabulate
+  GIT_TAG origin/master
+)
+```
+
 ### [Range-v3](https://github.com/ericniebler/range-v3)
 
 ```Cmake
