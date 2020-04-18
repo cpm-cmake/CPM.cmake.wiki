@@ -54,6 +54,16 @@ CPMAddPackage(
 )
 ```
 
+### [tabulate](https://github.com/p-ranav/tabulate)
+
+```CMake
+CPMAddPackage(
+  NAME tabulate
+  GITHUB_REPOSITORY p-ranav/tabulate
+  VERSION 1.0
+)
+```
+
 ## Testing
 
 ### [Doctest](https://github.com/onqtam/doctest)
@@ -355,17 +365,5 @@ CPMAddPackage(
   NAME Ccache.cmake
   GITHUB_REPOSITORY TheLartians/Ccache.cmake
   VERSION 1.2
-)
-```
-
-## Utilities
-
-### [tabulate](https://github.com/p-ranav/tabulate)
-
-```CMake
-CPMAddPackage(
-  NAME tabulate
-  GITHUB_REPOSITORY p-ranav/tabulate
-  VERSION 1.0
 )
 ```
