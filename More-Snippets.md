@@ -44,6 +44,16 @@ CPMAddPackage(
 )
 ```
 
+### [progress-cpp](https://github.com/prakhar1989/progress-cpp)
+
+```cmake
+CPMAddPackage(
+  NAME progresscpp
+  GITHUB_REPOSITORY prakhar1989/progress-cpp
+  GIT_TAG origin/master
+)
+```
+
 ## Testing
 
 ### [Doctest](https://github.com/onqtam/doctest)
