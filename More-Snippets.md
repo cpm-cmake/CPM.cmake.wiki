@@ -342,7 +342,7 @@ CPMAddPackage(
 
 ### [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
-```
+```cmake
 CPMAddPackage(
   NAME Eigen
   VERSION 3.2.8
