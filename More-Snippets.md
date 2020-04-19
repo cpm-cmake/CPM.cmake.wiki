@@ -423,3 +423,42 @@ CPMAddPackage(
         VERSION 1.3.1-cmake
 )
 ```
+### [CLAPACK](http://www.netlib.org/clapack)
+
+```cmake
+CPMAddPackage(
+        NAME CLAPACK
+        VERSION 3.2.1
+        URL http://www.netlib.org/clapack/clapack-3.2.1-CMAKE.tgz
+)
+# we need to set proper include headers
+if(CLAPACK_ADDED)
+  # Set include directories for the targets
+  target_include_directories(f2c INTERFACE "${CLAPACK_SOURCE_DIR}/INCLUDE")
+  target_include_directories(lapack INTERFACE "${CLAPACK_SOURCE_DIR}/INCLUDE")
+endif()
+```
+
+### [GLFW3](https://www.glfw.org/) 
+```cmake
+CPMAddPackage(
+        NAME GLFW
+        GITHUB_REPOSITORY glfw/glfw
+        GIT_TAG 3.3.2
+        OPTIONS
+          "GLFW_BUILD_TESTS OFF"
+          "GLFW_BUILD_EXAMPLES OFF"
+          "GLFW_BULID_DOCS OFF"
+)
+
+```
+
+
+### [GNU scientific library -GSL](https://www.gnu.org/software/gsl/) 
+```cmake
+CPMAddPackage(
+        NAME gsl
+        GITHUB_REPOSITORY ampl/gsl
+        VERSION 2.5.0
+)
+```
