@@ -388,3 +388,38 @@ CPMAddPackage(
   VERSION 1.2
 )
 ```
+
+## Scientific
+
+### [Eigen](https://gitlab.com/libeigen/eigen)
+```cmake
+CPMAddPackage(
+        NAME Eigen
+        VERSION 3.2.8
+        URL https://gitlab.com/libeigen/eigen/-/archive/3.2.8/eigen-3.2.8.tar.gz
+        OPTIONS
+        "EIGEN_LEAVE_TEST_IN_ALL_TARGET 0"
+)
+```
+
+### [FreeImage](http://freeimage.sourceforge.net/)
+```cmake
+CPMAddPackage(
+  NAME FreeImage
+  GITHUB_REPOSITORY Kanma/FreeImage
+  GIT_TAG 6bb613d9402926b3846dea1b417f20b6c596c5dc
+)
+
+if(FreeImage_ADDED)
+  target_include_directories(freeimage INTERFACE "${FreeImage_SOURCE_DIR}")
+endif()
+```
+
+### [Freetype](https://www.freetype.org/)
+```cmake
+CPMAddPackage(
+        NAME freetype
+        GITHUB_REPOSITORY Kintek-Software/extdep-freetype
+        VERSION 1.3.1-cmake
+)
+```
