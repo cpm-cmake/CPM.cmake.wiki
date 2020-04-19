@@ -356,6 +356,30 @@ if(Eigen_ADDED)
   target_include_directories(Eigen INTERFACE ${Eigen_SOURCE_DIR})
 endif()
 ```
+### [CLAPACK](http://www.netlib.org/clapack)
+
+```cmake
+CPMAddPackage(
+        NAME CLAPACK
+        VERSION 3.2.1
+        URL http://www.netlib.org/clapack/clapack-3.2.1-CMAKE.tgz
+)
+# we need to set proper include headers
+if(CLAPACK_ADDED)
+  # Set include directories for the targets
+  target_include_directories(f2c INTERFACE "${CLAPACK_SOURCE_DIR}/INCLUDE")
+  target_include_directories(lapack INTERFACE "${CLAPACK_SOURCE_DIR}/INCLUDE")
+endif()
+```
+
+### [GNU scientific library -GSL](https://www.gnu.org/software/gsl/) 
+```cmake
+CPMAddPackage(
+        NAME gsl
+        GITHUB_REPOSITORY ampl/gsl
+        VERSION 2.5.0
+)
+```
 
 ## CMake scripts
 
@@ -389,18 +413,7 @@ CPMAddPackage(
 )
 ```
 
-## Scientific
-
-### [Eigen](https://gitlab.com/libeigen/eigen)
-```cmake
-CPMAddPackage(
-        NAME Eigen
-        VERSION 3.2.8
-        URL https://gitlab.com/libeigen/eigen/-/archive/3.2.8/eigen-3.2.8.tar.gz
-        OPTIONS
-        "EIGEN_LEAVE_TEST_IN_ALL_TARGET 0"
-)
-```
+## Graphics / OpenGL
 
 ### [FreeImage](http://freeimage.sourceforge.net/)
 ```cmake
@@ -423,21 +436,7 @@ CPMAddPackage(
         VERSION 1.3.1-cmake
 )
 ```
-### [CLAPACK](http://www.netlib.org/clapack)
 
-```cmake
-CPMAddPackage(
-        NAME CLAPACK
-        VERSION 3.2.1
-        URL http://www.netlib.org/clapack/clapack-3.2.1-CMAKE.tgz
-)
-# we need to set proper include headers
-if(CLAPACK_ADDED)
-  # Set include directories for the targets
-  target_include_directories(f2c INTERFACE "${CLAPACK_SOURCE_DIR}/INCLUDE")
-  target_include_directories(lapack INTERFACE "${CLAPACK_SOURCE_DIR}/INCLUDE")
-endif()
-```
 
 ### [GLFW3](https://www.glfw.org/) 
 ```cmake
@@ -454,11 +453,3 @@ CPMAddPackage(
 ```
 
 
-### [GNU scientific library -GSL](https://www.gnu.org/software/gsl/) 
-```cmake
-CPMAddPackage(
-        NAME gsl
-        GITHUB_REPOSITORY ampl/gsl
-        VERSION 2.5.0
-)
-```
