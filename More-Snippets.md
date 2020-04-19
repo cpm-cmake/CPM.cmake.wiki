@@ -1,4 +1,6 @@
-Examples on how to include popular libraries using the [CPM CMake script](https://github.com/TheLartians/CPM). Feel free to extend the list with your own.
+Examples on how to include popular libraries using the [CPM CMake script](https://github.com/TheLartians/CPM). 
+Feel free to extend the list with your own.
+Please always refer to a specific version or commit, as branches are subject to change and referencing them could impact build reproducibility.
 
 ## CLI
 
@@ -50,7 +52,7 @@ CPMAddPackage(
 CPMAddPackage(
   NAME progresscpp
   GITHUB_REPOSITORY prakhar1989/progress-cpp
-  GIT_TAG origin/master
+  GIT_TAG 7bfba0d22d19c41323aa35541618b6ebec9d737c
 )
 ```
 
