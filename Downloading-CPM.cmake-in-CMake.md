@@ -2,7 +2,7 @@ As outlined in the [README](https://github.com/TheLartians/CPM.cmake/blob/master
 
 ````cmake
 set(CPM_DOWNLOAD_LOCATION "${CMAKE_BINARY_DIR}/cmake/CPM.cmake")
-set(CPM_VERSION 0.18)
+set(CPM_VERSION 0.22)
 
 if(NOT EXISTS ${CPM_DOWNLOAD_LOCATION})
   message(STATUS "Downloading CPM.cmake")
