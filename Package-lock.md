@@ -13,3 +13,11 @@ include(cmake/CPM.cmake)
 CPMUsePackageLock(package-lock.cmake)
 ```
 
+To generate and update the package lock file, run the `cpm-update-package-lock` target.
+
+```bash
+cmake -H. -Bbuild
+cmake --build build --target cpm-update-package-lock
+```
+
+All CPM dependencies will now be managed inside the package lock file.
