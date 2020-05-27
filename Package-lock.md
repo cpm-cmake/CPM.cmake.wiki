@@ -20,4 +20,4 @@ cmake -H. -Bbuild
 cmake --build build --target cpm-update-package-lock
 ```
 
-All CPM dependencies will now be managed inside the package lock file.
+All CPM.cmake dependencies will now be managed inside the package lock file.
