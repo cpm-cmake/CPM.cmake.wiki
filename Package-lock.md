@@ -1,4 +1,4 @@
-The package lock makes it easier to override transitive dependencies. When using a package lock file, dependencies can be updated without modifying the main project's `CMakeLists.txt`. Remember to add the package lock file to version control.
+The package lock makes it easier to manage and override transitive dependencies. When using a package lock file, dependencies can be updated without modifying the main or other project's `CMakeLists.txt`. The package lock file should be added to version control.
 
 ## Usage
 
@@ -6,12 +6,10 @@ After including CPM.cmake, call `CPMUsePackageLock(package-lock.cmake)` to inclu
 
 ## Example
 
-The following lines should be in the main `CMakeLists.txt`.
+The following lines should be added before declaring dependencies in the main `CMakeLists.txt`.
 
 ```cmake
 include(cmake/CPM.cmake)
 CPMUsePackageLock(package-lock.cmake)
-
-[...]
 ```
 
