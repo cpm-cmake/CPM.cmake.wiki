@@ -2,7 +2,9 @@ The package lock makes it easier to manage and override transitive dependencies.
 
 ## Usage
 
-After including CPM.cmake, call `CPMUsePackageLock(package-lock.cmake)` to include `package-lock.cmake`, if it exists. This file can be created and updated using the target `cpm-update-package-lock`. Note that it should be added to version control.
+After including CPM.cmake, call `CPMUsePackageLock(package-lock.cmake)` to include `package-lock.cmake`, if it exists. This file can be created and updated using the target `cpm-update-package-lock`.
+
+Note that version changes inside the CMakeLists are not registered after declaring packages through a package lock. To update a dependency, change according version in the `package-lock.cmake` file. Any transitive dependencies will need to be updated there as well and CPM.cmake will emit a warning if a newer version is required.
 
 ## Example
 
