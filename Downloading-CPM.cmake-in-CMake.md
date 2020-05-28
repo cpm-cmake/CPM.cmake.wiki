@@ -2,7 +2,7 @@ As outlined in the [README](https://github.com/TheLartians/CPM.cmake/blob/master
 
 ````cmake
 set(CPM_DOWNLOAD_LOCATION "${CMAKE_BINARY_DIR}/cmake/CPM.cmake")
-set(CPM_VERSION 0.22)
+set(CPM_VERSION 0.25)
 
 if(NOT EXISTS ${CPM_DOWNLOAD_LOCATION})
   message(STATUS "Downloading CPM.cmake")
@@ -12,4 +12,4 @@ endif(NOT EXISTS ${CPM_DOWNLOAD_LOCATION})
 include(${CPM_DOWNLOAD_LOCATION})
 ````
 
-To update the version of CPM.cmake that is included, just update the `CPM_VERSION` variable with the correct version *number*, omitting the `v` prefix.
+To update the version of CPM.cmake that is included, just update the `CPM_VERSION` variable with the correct version *number*, omitting the `v` prefix. Note that the CPM.cmake file at `${CMAKE_BINARY_DIR}/cmake/CPM.cmake` must be deleted after updating, otherwise the script will not use the selected version.
