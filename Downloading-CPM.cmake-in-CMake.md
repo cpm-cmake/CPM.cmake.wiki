@@ -13,3 +13,5 @@ include(${CPM_DOWNLOAD_LOCATION})
 ````
 
 To update the version of CPM.cmake that is included, just update the `CPM_VERSION` variable with the correct version *number*, omitting the `v` prefix.
+
+Note that downloading CPM.camke will not allow you to configure your project when offline, even if all dependencies are available in the `CPM_SOURCE_CACHE`.
