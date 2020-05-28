@@ -12,4 +12,4 @@ endif(NOT EXISTS ${CPM_DOWNLOAD_LOCATION})
 include(${CPM_DOWNLOAD_LOCATION})
 ````
 
-To update the version of CPM.cmake that is included, just update the `CPM_VERSION` variable with the correct version *number*, omitting the `v` prefix. Note that the CPM.cmake file at `${CMAKE_BINARY_DIR}/cmake/CPM.cmake` must be deleted after updating, otherwise the script will not use the selected version.
+To update the version of CPM.cmake that is included, just update the `CPM_VERSION` variable with the correct version *number*, omitting the `v` prefix. Note that the CPM.cmake file at `${CMAKE_BINARY_DIR}/cmake/CPM.cmake` must be deleted after updating, otherwise the file will not be re-downloaded.
