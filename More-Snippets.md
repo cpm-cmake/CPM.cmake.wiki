@@ -527,4 +527,15 @@ CPMAddPackage(
 
 ```
 
+## Scientific / Math Libraries
+### [GEOS](https://trac.osgeo.org/geos/)
 
+```
+set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${GEOS_SOURCE_DIR}/cmake")
+
+CPMAddPackage(
+  NAME geos
+  GITHUB_REPOSITORY libgeos/geos
+  GIT_TAG 3.8.1
+)
+```
