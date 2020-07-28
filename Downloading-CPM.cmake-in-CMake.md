@@ -14,5 +14,5 @@ include(${CPM_DOWNLOAD_LOCATION})
 
 To update the version of CPM.cmake that is included, just update the `CPM_VERSION` variable with the correct version *number*, omitting the `v` prefix.
 
-Note that downloading CPM.camke using the script above will not allow you to create new builds of your project when offline, even if all dependencies are available in the `CPM_SOURCE_CACHE`.
+Note that downloading CPM.cmake using the script above will not allow you to create new builds of your project when offline, even if all dependencies are available in the `CPM_SOURCE_CACHE`.
 Therefore, especially for libraries, it is recommended to add the CPM.cmake script to the source repository.
