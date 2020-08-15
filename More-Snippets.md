@@ -504,14 +504,19 @@ endif()
 ```
 
 ### [Freetype](https://www.freetype.org/)
+
 ```cmake
 CPMAddPackage(
-        NAME freetype
-        GITHUB_REPOSITORY Kintek-Software/extdep-freetype
-        VERSION 1.3.1-cmake
+  NAME freetype
+  GIT_REPOSITORY https://github.com/aseprite/freetype2.git
+  GIT_TAG VER-2-10-0
+  VERSION 2.10.0
 )
-```
 
+if (freetype_ADDED)
+  add_library(Freetype::Freetype ALIAS freetype)
+endif()
+```
 
 ### [GLFW3](https://www.glfw.org/) 
 ```cmake
