@@ -536,7 +536,7 @@ CPMAddPackage(
 ## Scientific / Math Libraries
 ### [GEOS](https://trac.osgeo.org/geos/)
 
-```
+```cmake
 set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${GEOS_SOURCE_DIR}/cmake")
 
 CPMAddPackage(
