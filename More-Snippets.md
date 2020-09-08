@@ -549,7 +549,7 @@ CPMAddPackage(
 ## Date / Time Libraries
 ### [Howard Hinnant's date library](https://github.com/HowardHinnant/date)
 
-```
+```cmake
 CPMAddPackage(
         NAME date
         GITHUB_REPOSITORY HowardHinnant/date
@@ -559,13 +559,13 @@ CPMAddPackage(
 
 In C++ code, include the library's header files like this:
 
-```
+```cxx
 #include "date/date.h"
 ```
 
 In your CMakeLists.txt, reference the library using `date` or `date::date` (see also [issue 148](https://github.com/TheLartians/CPM.cmake/issues/148)):
 
-```
+```cmake
 add_executable(mytarget ...)
 
 target_link_libraries(mytarget date::date)
