@@ -489,6 +489,20 @@ CPMAddPackage(
 )
 ```
 
+### [CPMLicences.cmake](https://github.com/TheLartians/CPMLicenses.cmake)
+
+```cmake
+CPMAddPackage(
+  NAME CPMLicenses.cmake 
+  GITHUB_REPOSITORY TheLartians/CPMLicenses.cmake
+  VERSION 0.0.4
+)
+
+cpm_licenses_create_disclaimer_target(
+  write-licenses "${CMAKE_CURRENT_BINARY_DIR}/third_party.txt" "${CPM_PACKAGES}"
+)
+```
+
 ## Graphics / OpenGL
 
 ### [FreeImage](http://freeimage.sourceforge.net/)
