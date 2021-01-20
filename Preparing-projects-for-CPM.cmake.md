@@ -8,5 +8,6 @@ CPM.cmake differs from conventional package managers as it supports adding any t
 6. Use the same version for the installed target for compatibility between local and global installations.
 7. Don't include tests or other projects from the main CMakeLists.
 8. Add your libraries dependencies using `CPMAddPackage` (for deterministic builds) or `CPMFindPackage` (will use global installs, if available).
+9. Scope any options your root `CMakeLists.txt` depends on (e.g. `BUILD_TESTING` -> `MY_LIBRARY_BUILD_TESTING`) 
 
 For a minimal example, see the [ModernCppStarter](https://github.com/TheLartians/ModernCppStarter).
