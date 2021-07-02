@@ -549,13 +549,15 @@ CPMAddPackage(
 
 ### [SFML-IMGUI](https://github.com/eliasdaler/imgui-sfml) 
 ```cmake
-CPMAddPackage("gh:ocornut/imgui#docking") # docking branch
+
+CPMAddPackage("gh:SFML/SFML#2.5.1")
+CPMAddPackage("gh:ocornut/imgui#docking")
 CPMAddPackage(
     GITHUB_REPOSITORY "eliasdaler/imgui-sfml"
     VERSION "2.3"
     OPTIONS "IMGUI_DIR ${imgui_SOURCE_DIR}"
-    OPTIONS "IMGUI_SFML_IMGUI_DEMO ON" # not including demo breaks build
 )
+add_compile_definitions(IMGUI_DISABLE_DEMO_WINDOWS) # imgui-sfml doesn't compile demo by default
 ```
 
 ## Scientific / Math Libraries
