@@ -1,4 +1,4 @@
-Examples on how to include popular libraries using the [CPM CMake script](https://github.com/TheLartians/CPM). 
+Examples on how to include popular libraries using the [CPM CMake script](https://github.com/cpm-cmake/CPM.cmake). 
 Feel free to extend the list with your own.
 Please always refer to a specific version or commit, as branches are subject to change and referencing them could impact build reproducibility.
 
@@ -545,6 +545,17 @@ CPMAddPackage(
           "GLFW_BULID_DOCS OFF"
 )
 
+```
+
+### [SFML-IMGUI](https://github.com/eliasdaler/imgui-sfml) 
+```cmake
+CPMAddPackage("gh:ocornut/imgui#docking") # docking branch
+CPMAddPackage(
+    GITHUB_REPOSITORY "eliasdaler/imgui-sfml"
+    VERSION "2.3"
+    OPTIONS "IMGUI_DIR ${imgui_SOURCE_DIR}"
+    OPTIONS "IMGUI_SFML_IMGUI_DEMO ON" # not including demo breaks build
+)
 ```
 
 ## Scientific / Math Libraries
