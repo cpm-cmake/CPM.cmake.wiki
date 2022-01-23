@@ -573,6 +573,18 @@ CPMAddPackage(
 )
 ```
 
+### [Imath](https://github.com/AcademySoftwareFoundation/Imath)
+```cmake
+CPMAddPackage(
+  NAME Imath
+  GITHUB_REPOSITORY AcademySoftwareFoundation/Imath
+  VERSION 3.1.4
+)
+if (Imath_ADDED)
+  target_include_directories(Imath INTERFACE "$<BUILD_INTERFACE:${Imath_SOURCE_DIR}/src>")
+endif()
+```
+
 ## Date / Time Libraries
 ### [Howard Hinnant's date library](https://github.com/HowardHinnant/date)
 
