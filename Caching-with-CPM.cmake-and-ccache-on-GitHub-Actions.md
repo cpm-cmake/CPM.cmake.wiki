@@ -50,9 +50,9 @@ Enable ccache support:
 - name: ccache cache files
     uses: actions/cache@v2
     with:
-    path: .ccache
-    key: ${ { matrix.config.name } }-ccache-${ { steps.ccache_cache_timestamp.outputs.timestamp } }
-    restore-keys: |
+      path: .ccache
+      key: ${ { matrix.config.name } }-ccache-${ { steps.ccache_cache_timestamp.outputs.timestamp } }
+      restore-keys: |
         ${ { matrix.config.name } }-ccache-
 ```
 
