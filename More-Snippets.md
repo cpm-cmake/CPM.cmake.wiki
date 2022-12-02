@@ -479,7 +479,7 @@ CPMAddPackage(
 )
 ```
 
-### [Ccache.camke](https://github.com/TheLartians/Ccache.cmake)
+### [Ccache.cmake](https://github.com/TheLartians/Ccache.cmake)
 
 ```cmake
 CPMAddPackage(
