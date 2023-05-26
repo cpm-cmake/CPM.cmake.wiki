@@ -355,6 +355,21 @@ if(asio_ADDED)
 endif()
 ```
 
+### [easylogingpp](https://github.com/amrayn/easyloggingpp)
+
+```cmake
+CPMAddPackage(
+  NAME easylogingpp
+  VERSION 9.96.7
+  GITHUB_REPOSITORY amrayn/easyloggingpp
+  OPTIONS
+  "build_static_lib ON"
+  "lib_utc_datetime ON"
+)
+# target_include_directories(<<Target>> PRIVATE "${easylogingpp_SOURCE_DIR}/src" <<etc>>)
+# target_link_libraries(<<Target>> PRIVATE easyloggingpp <<etc>>)
+```
+
 ## Entity Component Systems
 
 ### [EnTT](https://github.com/skypjack/entt)
@@ -585,7 +600,7 @@ endif()
 ## Date / Time Libraries
 ### [Howard Hinnant's date library](https://github.com/HowardHinnant/date)
 
-```cmake
+```**cmake**
 CPMAddPackage(
         NAME date
         GITHUB_REPOSITORY HowardHinnant/date
@@ -605,4 +620,4 @@ In your CMakeLists.txt, reference the library using `date` or `date::date` (see 
 add_executable(mytarget ...)
 
 target_link_libraries(mytarget date::date)
-```
+```****
