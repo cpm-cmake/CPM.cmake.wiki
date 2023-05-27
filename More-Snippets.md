@@ -366,7 +366,7 @@ CPMAddPackage(
   "build_static_lib ON"
   "lib_utc_datetime ON"
 )
-# target_include_directories(<<Target>> PRIVATE "${easylogingpp_SOURCE_DIR}/src" <<etc>>)
+# target_include_directories(<<Target>> SYSTEM PRIVATE "${easylogingpp_SOURCE_DIR}/src" <<etc>>)
 # target_link_libraries(<<Target>> PRIVATE easyloggingpp <<etc>>)
 ```
 
