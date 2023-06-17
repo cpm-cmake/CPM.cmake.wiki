@@ -189,6 +189,24 @@ CPMAddPackage(
 )
 ```
 
+### [zeux/pugixml](https://github.com/zeux/pugixml)
+
+```cmake
+CPMAddPackage(
+  NAME pugixml
+  URL https://github.com/zeux/pugixml/releases/download/v1.13/pugixml-1.13.tar.gz
+  VERSION 1.13
+  DOWNLOAD_ONLY YES
+)
+
+if(pugixml_ADDED)
+  # Header-only for simplicity, see manual for more options
+  add_library(pugixml INTERFACE)
+  target_compile_definitions(pugixml INTERFACE PUGIXML_HEADER_ONLY)
+  target_include_directories(pugixml INTERFACE ${pugixml_SOURCE_DIR}/src)
+endif()
+```
+
 ## Benchmarking
 
 ### [google/benchmark](https://github.com/google/benchmark)
