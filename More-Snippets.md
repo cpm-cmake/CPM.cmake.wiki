@@ -66,6 +66,18 @@ CPMAddPackage(
 )
 ```
 
+## Signaling
+
+### [SigC++](https://github.com/libsigcplusplus/libsigcplusplus)
+
+```
+CPMAddPackage("gh:libsigcplusplus/libsigcplusplus#3.6.0")
+if(libsigcplusplus_ADDED)
+    set(SIGCPP_INCLUDE_DIRS ${libsigcplusplus_SOURCE_DIR} ${libsigcplusplus_BINARY_DIR} )
+    set(SIGCPP_LIBRARY sigc-3.0)
+endif()
+```
+
 ## Testing
 
 ### [Doctest](https://github.com/onqtam/doctest)
