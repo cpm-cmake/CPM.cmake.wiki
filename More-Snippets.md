@@ -116,7 +116,7 @@ CPMAddPackage(
 
 ## Language extensions
 
-### Boost
+### [Boost](https://github.com/boostorg/boost)
 
 Starting from boost-1.85.0 there's b2 version and cmake version. Now they give incompatible install targets. The CMake module `find_package(Boost ...)` looks for b2 version that was previously installed on system or installed at a directory that specified by environment variable `CMAKE_PREFIX_PATH` .
 
@@ -398,6 +398,19 @@ CPMAddPackage(
 )
 # target_include_directories(<<Target>> SYSTEM PRIVATE "${easylogingpp_SOURCE_DIR}/src" <<etc>>)
 # target_link_libraries(<<Target>> PRIVATE easyloggingpp <<etc>>)
+```
+
+### [fmtlog](https://github.com/MengRao/fmtlog)
+
+Until fmtlog haven't merged a better CMake part, you can use this [version](https://github.com/Arniiiii/fmtlog_cmake_fix)
+
+```cmake
+CPMAddPackage(
+ NAME fmtlog
+ GIT_REPOSITORY "https://github.com/Arniiiii/fmtlog_cmake_fix" 
+ TAG master 
+ OPTIONS "fmtlog_ENABLE_CPM ON"
+)
 ```
 
 ## Entity Component Systems
