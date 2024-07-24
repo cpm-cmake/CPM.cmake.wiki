@@ -80,6 +80,15 @@ endif()
 
 ## Testing
 
+### [boost-ext/ut](https://github.com/boost-ext/ut)
+```cmake
+CPMAddPackage(
+  NAME ut
+  GITHUB_REPOSITORY boost-ext/ut
+  GIT_TAG 2.1.0
+)
+```
+
 ### [Doctest](https://github.com/onqtam/doctest)
 
 ```cmake
