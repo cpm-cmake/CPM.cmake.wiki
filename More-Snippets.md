@@ -127,13 +127,7 @@ CPMAddPackage(
 
 ### [Boost](https://github.com/boostorg/boost)
 
-Starting from boost-1.85.0 there's b2 version and cmake version. Now they give incompatible install targets. The CMake module `find_package(Boost ...)` looks for b2 version that was previously installed on system or installed at a directory that specified by environment variable `CMAKE_PREFIX_PATH` .
-
-From version 1.73.0.beta1 there's CMake part at boost at `tools/CMake`. It allows to use boost from CMake, but you need one patch. The Boost's cmake part gives install targets like for b2, but not from 1.85.0. Though, the `tools/boost_install` exists starting from version `boost-1.70.0.beta1`  and contains rules how to emulate b2 installation via CMake.
-
-Since b2 and cmake versions are incompatible in a way of install targets, regular CPMAddPackage wouldn't be enough.
-
-There's a guy who wrote a script to solve this. Check repo [Arniiiii/ModernCppStarterExampleBoostCmake](https://github.com/Arniiiii/ModernCppStarterExampleBoostCmake)
+Check [Arniiiii/AddBoost.cmake](https://github.com/Arniiiii/AddBoost.cmake).
 
 ### [Range-v3](https://github.com/ericniebler/range-v3)
 
