@@ -113,7 +113,7 @@ CPMAddPackage(
 
 ```cmake
 CPMAddPackage(
-  NAME googletest
+  NAME gtest
   GITHUB_REPOSITORY google/googletest
   GIT_TAG release-1.8.1
   VERSION 1.8.1
