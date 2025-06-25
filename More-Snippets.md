@@ -686,7 +686,7 @@ project(wxWidgetsExample)
 
 include(../../cmake/CPM.cmake)
 
-CPMAddPackage("gh:wxWidgets/wxWidgets@3.2.5")
+CPMAddPackage("gh:wxWidgets/wxWidgets@3.3.0")
 
 # ---- Executable (with gui) ----
 
